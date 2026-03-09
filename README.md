@@ -1,5 +1,18 @@
-📝 Notion: [My Notion Page](https://www.notion.so/Youtube-1a082bf241bc80158f41e8953c10a3b6?pvs=4)
+# Portfolio
 
-🐙 GitHub: My GitHub Repository
+Static Next.js portfolio deployed to GitHub Pages.
 
-📺 YouTube: My YouTube Channel
+## Scripts
+
+- `pnpm dev`
+- `pnpm build`
+- `pnpm typecheck`
+
+## Deployment
+
+This repo is configured for static export with GitHub Pages.
+
+- `next.config.mjs` derives `basePath` from `GITHUB_REPOSITORY` during production builds.
+- The deployed site path therefore matches the repository name automatically.
+- To publish at `/Portfolio`, the GitHub repository itself must be named `Portfolio`.
+- The current local `origin` decides which repository GitHub Actions deploys to.
